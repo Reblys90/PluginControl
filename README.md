@@ -17,9 +17,7 @@ Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten S
    ```
 3. Im Systemmenü **Dalamud Plugins** wählen (oder `/xlplugins` eingeben), nach **Plugin Control** suchen und installieren.
 
-> **Eine Adresse für alles:** Über diese Adresse findest du [alle Plugins von Reblys](https://github.com/Reblys90/PluginControl#alle-plugins-von-reblys) im Installer, auch neue. Jedes lässt sich einzeln installieren, auch ohne Plugin Control. Mit Plugin Control kannst du sie alle an einem Ort verwalten, sie erscheinen dort automatisch.
-
-**Öffnen:** im Plugin-Installer unter „Installierte Plugins“, über „Plugins“ in der Serverleiste oder mit `/plugincontrol`.
+**Öffnen:** im Plugin-Installer unter „Installierte Plugins“ über „Plugins“ in der Serverleiste oder mit `/plugincontrol`.
 
 ## Funktionen
 
@@ -31,22 +29,9 @@ Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten S
 
 **Eigenes Plugin anschließen:** So gibst du als Entwickler Optionen frei: [Anleitung](anschluss/README.md).
 
-## Alle Plugins von Reblys
-
-<!-- plugins:start (kommt automatisch von sammeln.py) -->
-
-- **[Char Organizer](https://github.com/Reblys90/CharOrganizer)**: Alle Chars aufgeräumt: Leisten, Makros, HUD und Sets
-
-<!-- plugins:ende -->
-
-Alle Repos: [github.com/Reblys90](https://github.com/Reblys90?tab=repositories)
-
 ## Neuigkeiten
 
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
-
-**Letzte Anpassungen** (29.12.2026)
-- **Neu:** Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar; Links zu den GitHub-Seiten der Plugins
 
 **0.1.0** (29.12.2026)
 - Ein Reiter je Plugin mit An/Aus, Öffnen und den wichtigsten Schaltern
