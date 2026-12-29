@@ -37,6 +37,7 @@ Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten S
 
 - **[Char Organizer](https://github.com/Reblys90/CharOrganizer)**: Alle Chars aufgeräumt: Leisten, Makros, HUD und Sets
 - **[Fleet Watch](https://github.com/Reblys90/FleetWatch)**: Zeigt, wann deine U-Boote und Luftschiffe zurück sind, und meldet sich dann
+- **[Item Kompass](https://github.com/Reblys90/ItemKompass)**: Marktpreise vergleichen und nachsehen, wo es einen Gegenstand gibt
 
 <!-- plugins:ende -->
 

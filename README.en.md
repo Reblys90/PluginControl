@@ -37,6 +37,7 @@ Manage your plugins in one place: one tab per plugin with the main switches
 
 - **[Char Organizer](https://github.com/Reblys90/CharOrganizer)**: Keep all your characters tidy.
 - **[Fleet Watch](https://github.com/Reblys90/FleetWatch)**: Shows when your submarines and airships return and lets you know
+- **[Item Kompass](https://github.com/Reblys90/ItemKompass)**: Compare market prices and look up where to get an item
 
 <!-- plugins:ende -->
 
