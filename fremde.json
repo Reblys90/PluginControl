@@ -4,10 +4,6 @@
     {
       "internalName": "YesAlready",
       "name": "YesAlready",
-      "repo": "https://github.com/PunishXIV/YesAlready",
-      "address": "https://love.puni.sh/ment.json",
-      "de": "Bestätigt Abfragen im Spiel automatisch. In Plugin Control ein- und ausschaltbar, mit Pause.",
-      "en": "Confirms in-game prompts automatically. Can be switched on, off and paused in Plugin Control.",
       "options": [
         { "id": "on", "type": "toggle", "de": "Bestätigt automatisch", "en": "Confirms automatically", "get": "YesAlready.IsPluginEnabled", "set": "YesAlready.SetPluginEnabled" },
         { "id": "pause1", "type": "button", "de": "1 Minute Pause", "en": "Pause for 1 minute", "tipDe": "Danach schaltet es sich von selbst wieder ein.", "tipEn": "It turns itself back on afterwards.", "set": "YesAlready.PausePlugin", "argument": 60000 },

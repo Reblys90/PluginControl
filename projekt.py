@@ -5,7 +5,7 @@ python3 projekt.py              legt es beim ersten Mal an, danach frischt es di
 python3 projekt.py repo.json    dasselbe mit der Liste aus dieser Datei (so ruft liste.sh es nach jedem Hochladen auf)
 
 Die Plugins kommen aus der gemeinsamen Liste (repo.json in PluginControl), die eingebundenen von anderen aus fremde.json dort. Eigene Karten bleiben unberuehrt,
-geloescht wird nie etwas.
+geloescht wird nur die Karte eines Partners, der ausgetragen wurde.
 """
 import json
 import pathlib
@@ -58,6 +58,8 @@ else:
 foreign = pathlib.Path(__file__).resolve().parent / "fremde.json"
 foreign = json.loads(foreign.read_text(encoding="utf-8")) if foreign.is_file() else online("fremde.json")
 FOREIGN = [f for f in foreign["plugins"] if f.get("name") and f.get("repo")]
+# ohne "repo" ist es kein Partner, das Tool kennt nur seine Schalter: eine fruehere Karte kommt weg
+DROPPED = {f["internalName"] for f in foreign["plugins"] if not f.get("repo")}
 
 found = json.loads(gh("project", "list", "--owner", USER, "--limit", "200", "--format", "json"))["projects"]
 project = next((p for p in found if p["title"] == TITLE), None)
@@ -134,6 +136,10 @@ def link_field():
 
 
 items = load()
+for item in [i for i in items if plugin_of(i) in DROPPED and i["content"].get("title", "").endswith("(eingebunden)")]:
+    if gh("project", "item-delete", number, "--owner", USER, "--id", item["id"], need=False) is not None:
+        print(f"Karte entfernt: {item['content']['title']}")
+        items.remove(item)
 field = link_field()
 for item in items if field else []:
     link = links.get(plugin_of(item))
