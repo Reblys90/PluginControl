@@ -14,6 +14,12 @@ import sys
 
 USER = "Reblys90"
 TITLE = "Plugins von Reblys"
+# Plugins von anderen, die Reblys einbindet: nur Karte und Link zum Original, sie kommen nicht in die Dalamud-Adresse
+FOREIGN = [
+    {"id": "YesAlready", "name": "YesAlready", "repo": "https://github.com/PunishXIV/YesAlready",
+     "de": "Bestätigt Abfragen im Spiel automatisch. In Plugin Control ein- und ausschaltbar, mit Pause.",
+     "en": "Confirms in-game prompts automatically. Can be switched on, off and paused in Plugin Control."},
+]
 ADDRESS = f"https://raw.githubusercontent.com/{USER}/PluginControl/main/repo.json"
 
 
@@ -58,7 +64,9 @@ if project is None:
 number = str(project["number"])
 
 lines = [f"- **[{p['Name']}]({p['RepoUrl']})**: {side(p.get('Punchline', ''), 0)}" for p in plugins]
-readme = "\n".join(["Alle Plugins über eine Adresse in Dalamud / all plugins with one address in Dalamud:", "", "```", ADDRESS, "```", "", *lines])
+readme = "\n".join(["Alle Plugins über eine Adresse in Dalamud / all plugins with one address in Dalamud:", "", "```", ADDRESS, "```", "", *lines,
+                    "", "**Eingebunden, von anderen Entwicklern / integrated, by other developers**", "",
+                    *[f"- **[{f['name']}]({f['repo']})**: {f['de']}" for f in FOREIGN]])
 gh("project", "edit", number, "--owner", USER, "--visibility", "PUBLIC", "--readme", readme,
    "--description", "Alle Dalamud-Plugins von Reblys / all Dalamud plugins by Reblys")
 
@@ -70,20 +78,31 @@ for item in items:
     if mark and content.get("id"):
         cards[mark[1]] = content
 
-for p in plugins:
-    version = ".".join(p["AssemblyVersion"].split(".")[:3])  # die 4. Stelle wird nirgends gezeigt
-    title = f"{p['Name']} {version}"
-    body = "\n".join([side(p.get("Punchline", ""), 0), "", side(p.get("Punchline", ""), 1), "", f"**Repo:** {p['RepoUrl']}",
-                      f"**Version:** {version}, Dalamud-API {p.get('DalamudApiLevel', '?')}", "", f"<!-- plugin:{p['InternalName']} -->"])
-    card = cards.get(p["InternalName"])
+
+def put(key, title, body, repo=None):
+    body += f"\n\n<!-- plugin:{key} -->"
+    card = cards.get(key)
     if card is None:
         gh("project", "item-create", number, "--owner", USER, "--title", title, "--body", body)
-        gh("project", "link", number, "--owner", USER, "--repo", f"{USER}/{p['RepoUrl'].rstrip('/').split('/')[-1]}", need=False)
+        if repo:
+            gh("project", "link", number, "--owner", USER, "--repo", repo, need=False)
         print(f"Neue Karte: {title}")
     elif card.get("title") != title or (card.get("body") or "").replace("\r\n", "\n").strip() != body:
         gh("project", "item-edit", "--id", card["id"], "--title", title, "--body", body)
         print(f"Aufgefrischt: {title}")
     else:
         print(f"Passt schon: {title}")
+
+
+for p in plugins:
+    version = ".".join(p["AssemblyVersion"].split(".")[:3])  # die 4. Stelle wird nirgends gezeigt
+    text = p.get("Punchline", "")
+    put(p["InternalName"], f"{p['Name']} {version}",
+        "\n".join([side(text, 0), "", side(text, 1), "", f"**Repo:** {p['RepoUrl']}", f"**Version:** {version}, Dalamud-API {p.get('DalamudApiLevel', '?')}"]),
+        f"{USER}/{p['RepoUrl'].rstrip('/').split('/')[-1]}")
+
+for f in FOREIGN:
+    put(f["id"], f"{f['name']} (eingebunden)",
+        "\n".join([f["de"], "", f["en"], "", f"**Original:** {f['repo']}", "Von einem anderen Entwickler, Installation und Hilfe dort. / By another developer, install and support there."]))
 
 print(f"Fertig: {project['url']}")
