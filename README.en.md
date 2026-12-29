@@ -28,7 +28,7 @@ Manage your plugins in one place: one tab per plugin with the main switches
 - **Everything in one place:** plugins by Reblys can be used completely inside the tab, with all pages and settings, once they support it. Their own window is still there.
 - **Plugins by Reblys appear by themselves**, new ones too. Plugin Control checks the public GitHub repos every 6 hours. No game data is sent.
 - **Add other plugins:** pick them from the installed ones in the "Overview". For YesAlready there is also on/off for the confirmations and a pause.
-- **Install partner plugins later:** if Reblys adds plugins by other developers, they are in the "Overview", with a link to the original, the Dalamud address to copy and an install button.
+- **Partner plugins:** if Reblys adds plugins by other developers, they appear by themselves and can be used completely inside the tab if they take part. A missing one is in the "Overview" for installing later, with a link to the original, the Dalamud address to copy and an install button.
 - **Quick access:** left click "Plugins" in the server info bar for the switches of all plugins, right click opens the window.
 - **Installing and updating:** the buttons open the Dalamud installer at the right place.
 
@@ -50,7 +50,7 @@ All repos: [github.com/Reblys90](https://github.com/Reblys90?tab=repositories)
 <!-- neu:start (generated from CHANGELOG.md) -->
 
 **Latest changes** (2026-12-29)
-- **New:** Plugins by Reblys can be used completely inside the tab once they support it; One address for all plugins by Reblys, each can still be installed on its own
+- **New:** Partner plugins appear by themselves and can be used completely inside the tab if they take part; Plugins by Reblys can be used completely inside the tab once they support it; One address for all plugins by Reblys, each can still be installed on its own
 - **Improvements:** Overview: on/off, open and settings right in each row, no more empty tabs
 - **Hotfix:** The partner list is up to date right after an update
 
