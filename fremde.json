@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "plugins": [
+    {
+      "internalName": "YesAlready",
+      "options": [
+        { "id": "on", "type": "toggle", "de": "Bestätigt automatisch", "en": "Confirms automatically", "get": "YesAlready.IsPluginEnabled", "set": "YesAlready.SetPluginEnabled" },
+        { "id": "pause1", "type": "button", "de": "1 Minute Pause", "en": "Pause for 1 minute", "tipDe": "Danach schaltet es sich von selbst wieder ein.", "tipEn": "It turns itself back on afterwards.", "set": "YesAlready.PausePlugin", "argument": 60000 },
+        { "id": "pause5", "type": "button", "de": "5 Minuten Pause", "en": "Pause for 5 minutes", "tipDe": "Danach schaltet es sich von selbst wieder ein.", "tipEn": "It turns itself back on afterwards.", "set": "YesAlready.PausePlugin", "argument": 300000 }
+      ]
+    }
+  ]
+}

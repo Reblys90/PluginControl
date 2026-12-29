@@ -1,0 +1,37 @@
+[
+  {
+    "Author": "R3BLY5",
+    "Name": "Plugin Control",
+    "InternalName": "PluginControl",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten Schaltern\n\nEN: Manage your plugins in one place: one tab per plugin with the main switches\n\nBefehle / Commands: /plugincontrol",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten Schaltern / Manage your plugins in one place: one tab per plugin with the main switches",
+    "AcceptsFeedback": true,
+    "CategoryTags": [
+      "ui",
+      "utility"
+    ],
+    "Tags": [
+      "plugin",
+      "manager",
+      "verwaltung",
+      "verwalten",
+      "settings",
+      "einstellungen",
+      "schalter",
+      "toggle"
+    ],
+    "Changelog": "- Ein Reiter je Plugin mit An/Aus, Öffnen und den wichtigsten Schaltern\n- Plugins von Reblys erscheinen von selbst, auch neue\n- Andere Plugins lassen sich hinzufügen, YesAlready mit Pause\n- Schnellzugriff in der Serverleiste\n\nEN:\n- One tab per plugin with on/off, open and the main switches\n- Plugins by Reblys appear by themselves, new ones too\n- Other plugins can be added, YesAlready with a pause\n- Quick access in the server info bar",
+    "RepoUrl": "https://github.com/Reblys90/PluginControl",
+    "IconUrl": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/latest.zip"
+  }
+]
