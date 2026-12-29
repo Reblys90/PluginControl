@@ -3,7 +3,7 @@
     "Author": "R3BLY5",
     "Name": "Plugin Control",
     "InternalName": "PluginControl",
-    "AssemblyVersion": "0.1.0.7",
+    "AssemblyVersion": "0.1.0.8",
     "Description": "Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten Schaltern\n\nEN: Manage your plugins in one place: one tab per plugin with the main switches\n\nBefehle / Commands: /plugincontrol",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -27,12 +27,12 @@
       "schalter",
       "toggle"
     ],
-    "Changelog": "- Neu: Plugins von Reblys lassen sich ganz im Reiter bedienen, sobald sie es unterstützen; Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar\n\nEN:\n- New: Plugins by Reblys can be used completely inside the tab once they support it; One address for all plugins by Reblys, each can still be installed on its own",
+    "Changelog": "- Neu: Plugins von Reblys lassen sich ganz im Reiter bedienen, sobald sie es unterstützen; Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar\n- Verbesserungen: Übersicht: An/Aus, Öffnen und Einstellungen direkt in jeder Zeile, keine leeren Reiter mehr\n- Hotfix: Die Partnerliste ist nach einem Update sofort aktuell\n\nEN:\n- New: Plugins by Reblys can be used completely inside the tab once they support it; One address for all plugins by Reblys, each can still be installed on its own\n- Improvements: Overview: on/off, open and settings right in each row, no more empty tabs\n- Hotfix: The partner list is up to date right after an update",
     "RepoUrl": "https://github.com/Reblys90/PluginControl",
     "IconUrl": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.7.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.7.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.7.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.8.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.8.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.8.zip"
   },
   {
     "Author": "R3BLY5",

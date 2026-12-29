@@ -23,7 +23,8 @@ Manage your plugins in one place: one tab per plugin with the main switches
 
 ## Features
 
-- **One tab per plugin:** on/off, open and the main switches, as far as the plugin shares them.
+- **Overview:** all plugins in one list, each row with on/off, open and settings.
+- **Tabs:** the main switches of a plugin. Plugins by other developers only get a tab if they share switches.
 - **Everything in one place:** plugins by Reblys can be used completely inside the tab, with all pages and settings, once they support it. Their own window is still there.
 - **Plugins by Reblys appear by themselves**, new ones too. Plugin Control checks the public GitHub repos every 6 hours. No game data is sent.
 - **Add other plugins:** pick them from the installed ones in the "Overview". For YesAlready there is also on/off for the confirmations and a pause.
@@ -50,6 +51,8 @@ All repos: [github.com/Reblys90](https://github.com/Reblys90?tab=repositories)
 
 **Latest changes** (2026-12-29)
 - **New:** Plugins by Reblys can be used completely inside the tab once they support it; One address for all plugins by Reblys, each can still be installed on its own
+- **Improvements:** Overview: on/off, open and settings right in each row, no more empty tabs
+- **Hotfix:** The partner list is up to date right after an update
 
 **0.1.0** (2026-12-29)
 - One tab per plugin with on/off, open and the main switches

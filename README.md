@@ -23,7 +23,8 @@ Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten S
 
 ## Funktionen
 
-- **Reiter je Plugin:** An/Aus, Öffnen und die wichtigsten Schalter, soweit das Plugin sie freigibt.
+- **Übersicht:** alle Plugins in einer Liste, je Zeile An/Aus, Öffnen und Einstellungen.
+- **Reiter:** die wichtigsten Schalter eines Plugins. Plugins anderer Entwickler bekommen nur einen Reiter, wenn sie Schalter freigeben.
 - **Alles an einem Ort:** Plugins von Reblys lassen sich ganz im Reiter bedienen, mit allen Seiten und Einstellungen, sobald sie das unterstützen. Das eigene Fenster gibt es weiterhin.
 - **Plugins von Reblys erscheinen von selbst**, auch neue. Dafür schaut Plugin Control alle 6 Stunden in die öffentlichen GitHub-Repos. Dabei werden keine Spieldaten verschickt.
 - **Andere Plugins hinzufügen:** in der „Übersicht“ aus den installierten auswählen. Für YesAlready gibt es zusätzlich An/Aus der Bestätigungen und Pause.
@@ -50,6 +51,8 @@ Alle Repos: [github.com/Reblys90](https://github.com/Reblys90?tab=repositories)
 
 **Letzte Anpassungen** (29.12.2026)
 - **Neu:** Plugins von Reblys lassen sich ganz im Reiter bedienen, sobald sie es unterstützen; Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar
+- **Verbesserungen:** Übersicht: An/Aus, Öffnen und Einstellungen direkt in jeder Zeile, keine leeren Reiter mehr
+- **Hotfix:** Die Partnerliste ist nach einem Update sofort aktuell
 
 **0.1.0** (29.12.2026)
 - Ein Reiter je Plugin mit An/Aus, Öffnen und den wichtigsten Schaltern
