@@ -8,5 +8,6 @@
 | --- | --- |
 | `<InternalName>.ControlOptions` | `Func<string>`: JSON `{"v":1,"options":[...]}` |
 | `<InternalName>.ControlSet` | `Func<string, string, bool>`: id, new value |
+| `<InternalName>.ControlDraw` | optional, `Func<bool>`: draws the whole window content into the tab (no `ImGui.Begin`); `false` = shown in its own window |
 
 Option: `id`, `type` (`toggle`, `number`, `choice`, `button`), `de`, `en`, `tipDe`, `tipEn`, `value` (text, `"true"`/`"false"` for toggles), `min`/`max`/`unit` (number), `choices` with `value`/`de`/`en` (choice).

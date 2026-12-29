@@ -13,6 +13,10 @@ namespace PluginControlLink;
 //   link = new ControlLink(pluginInterface)
 //       .Toggle("chat", "Meldung im Chat", "Notify in chat", () => config.Chat, v => { config.Chat = v; Save(); })
 //       .Number("size", "Größe", "Size", 80, 200, "%", () => config.Percent, v => { config.Percent = v; Save(); });
+// Das ganze Fenster im Reiter von Plugin Control zeigen / show your whole window inside Plugin Control's tab:
+//       .Window(() => open, DrawContent)
+// DrawContent zeichnet nur den Inhalt, ohne ImGui.Begin/End. Ist das eigene Fenster offen, wird im Reiter nichts gezeichnet.
+// link.Embedded ist wahr, solange der Inhalt dort zu sehen ist. / DrawContent draws the content only, without ImGui.Begin/End.
 //   ...
 //   link.Dispose();   // in Dispose() des Plugins / in your plugin's Dispose()
 //
@@ -22,11 +26,16 @@ internal sealed class ControlLink : IDisposable
     private readonly List<(string Id, Func<JsonObject> Describe, Action<string> Set)> options = new();
     private readonly ICallGateProvider<string> describe;
     private readonly ICallGateProvider<string, string, bool> set;
+    private readonly ICallGateProvider<bool> window;
+    private Func<bool>? ownWindowOpen;
+    private Action? draw;
+    private long drawnAt = -1000;
 
     public ControlLink(IDalamudPluginInterface pluginInterface)
     {
         describe = pluginInterface.GetIpcProvider<string>($"{pluginInterface.InternalName}.ControlOptions");
         set = pluginInterface.GetIpcProvider<string, string, bool>($"{pluginInterface.InternalName}.ControlSet");
+        window = pluginInterface.GetIpcProvider<bool>($"{pluginInterface.InternalName}.ControlDraw");
         describe.RegisterFunc(Describe);
         set.RegisterFunc(Set);
     }
@@ -35,6 +44,26 @@ internal sealed class ControlLink : IDisposable
     {
         describe.UnregisterFunc();
         set.UnregisterFunc();
+        if (draw != null) window.UnregisterFunc();
+    }
+
+    // wird der Inhalt gerade im Reiter von Plugin Control gezeigt?
+    public bool Embedded => Environment.TickCount64 - drawnAt < 250;
+
+    public ControlLink Window(Func<bool> isOwnWindowOpen, Action drawContent)
+    {
+        (ownWindowOpen, draw) = (isOwnWindowOpen, drawContent);
+        window.RegisterFunc(DrawInTab);
+        return this;
+    }
+
+    // false = steht gerade im eigenen Fenster
+    private bool DrawInTab()
+    {
+        if (ownWindowOpen!()) return false;
+        drawnAt = Environment.TickCount64;
+        draw!();
+        return true;
     }
 
     public ControlLink Toggle(string id, string de, string en, Func<bool> get, Action<bool> change, string tipDe = "", string tipEn = "") =>

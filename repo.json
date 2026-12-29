@@ -3,7 +3,7 @@
     "Author": "R3BLY5",
     "Name": "Plugin Control",
     "InternalName": "PluginControl",
-    "AssemblyVersion": "0.1.0.4",
+    "AssemblyVersion": "0.1.0.6",
     "Description": "Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten Schaltern\n\nEN: Manage your plugins in one place: one tab per plugin with the main switches\n\nBefehle / Commands: /plugincontrol",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -27,12 +27,12 @@
       "schalter",
       "toggle"
     ],
-    "Changelog": "- Neu: Partner-Plugins wie YesAlready in der Übersicht nachinstallieren; Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar; Links zu den GitHub-Seiten der Plugins\n\nEN:\n- New: Install partner plugins like YesAlready later from the overview; One address for all plugins by Reblys, each can still be installed on its own; Links to the plugins' GitHub pages",
+    "Changelog": "- Neu: Plugins von Reblys lassen sich ganz im Reiter bedienen, sobald sie es unterstützen; Partner-Plugins wie YesAlready in der Übersicht nachinstallieren; Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar\n\nEN:\n- New: Plugins by Reblys can be used completely inside the tab once they support it; Install partner plugins like YesAlready later from the overview; One address for all plugins by Reblys, each can still be installed on its own",
     "RepoUrl": "https://github.com/Reblys90/PluginControl",
     "IconUrl": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/latest.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.6.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.6.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/PluginControl/main/PluginControl-0.1.0.6.zip"
   },
   {
     "Author": "R3BLY5",
