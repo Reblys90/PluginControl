@@ -6,6 +6,9 @@ cd "$(dirname "$0")"
 user=$1
 python3 sammeln.py "$@"
 git add repo.json README.md README.en.md
-git diff --cached --quiet && exit 0
-git -c user.name="$user" -c user.email="$user@users.noreply.github.com" commit --quiet -m "Liste der Plugins"
-git push --quiet
+if ! git diff --cached --quiet; then
+    git -c user.name="$user" -c user.email="$user@users.noreply.github.com" commit --quiet -m "Liste der Plugins"
+    git push --quiet
+fi
+# Projektseite auf GitHub: fehlende Karten anlegen, vorhandene auffrischen
+python3 projekt.py repo.json || echo "Projektseite nicht aufgefrischt, das Plugin selbst ist aber hochgeladen."
