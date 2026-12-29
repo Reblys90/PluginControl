@@ -38,7 +38,7 @@
     "Author": "R3BLY5",
     "Name": "Char Organizer",
     "InternalName": "HotbarCopyCharSync",
-    "AssemblyVersion": "0.3.59.11",
+    "AssemblyVersion": "0.3.59.14",
     "Description": "Bringt Ordnung in deine Charaktere: Leisten, Makros, HUD und Ausrüstungssets verwalten, abgleichen und sichern. Mit Craft- und Klassen-Makros, frei wählbaren Makrosymbolen und Reitern, die du nach Bedarf ausblendest.\n\nEN: Keep your characters tidy: manage, sync and back up hotbars, macros, HUD and gear sets. Includes crafting and class macros, custom macro icons and tabs you can hide.\n\nBefehle / Commands: /charorg",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -85,11 +85,11 @@
       "char organizer",
       "hotbar copy"
     ],
-    "Changelog": "- Neu: Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel\n- Verbesserungen: Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter \"Set-Menüs\" entfernt (angelegte Makros bleiben)\n- Hotfix: Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert\n\nEN:\n- New: Show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide\n- Improvements: Clearer gear set list and interface, adjustable size per page and window, \"Set menus\" tab removed (macros already created stay)\n- Hotfix: Outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels",
+    "Changelog": "- Neu: Liste der installierten Dalamud-Plugins sichern und nach einem PC-Wechsel samt Adressen und auf Wunsch Einstellungen auf Knopfdruck wieder installieren, mit Prüfung, ob sie noch verfügbar sind, Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel\n- Verbesserungen: Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter \"Set-Menüs\" entfernt (angelegte Makros bleiben)\n- Hotfix: Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert\n\nEN:\n- New: Save the list of installed Dalamud plugins and reinstall it with all addresses and, if you like, settings at one click on a new PC, with a check whether they are still available, show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide\n- Improvements: Clearer gear set list and interface, adjustable size per page and window, \"Set menus\" tab removed (macros already created stay)\n- Hotfix: Outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels",
     "RepoUrl": "https://github.com/Reblys90/CharOrganizer",
     "IconUrl": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/HotbarCopyCharSync-0.3.59.11.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/HotbarCopyCharSync-0.3.59.11.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/HotbarCopyCharSync-0.3.59.11.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/HotbarCopyCharSync-0.3.59.14.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/HotbarCopyCharSync-0.3.59.14.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/HotbarCopyCharSync-0.3.59.14.zip"
   }
 ]
