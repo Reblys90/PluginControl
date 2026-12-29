@@ -35,9 +35,15 @@ while True:
         break
     page += 1
 
+# Private Repos sind noch nicht fertige Plugins, die bleiben draussen
+for repo in [r for r in extra if r not in repos]:
+    about = gh(f"repos/{user}/{repo}")
+    if about and not json.loads(about)["private"]:
+        repos.append(repo)
+
 entries = [e for e in json.loads(path.read_text(encoding="utf-8-sig")) if e["InternalName"] == own]
 seen = {own}
-for repo in dict.fromkeys(repos + extra):
+for repo in repos:
     if repo == own:
         continue
     text = gh("-H", "Accept: application/vnd.github.raw+json", f"repos/{user}/{repo}/contents/repo.json")
@@ -69,7 +75,7 @@ def side(text, lang):
 for file, lang in (("README.md", 0), ("README.en.md", 1)):
     readme = path.parent / file
     lines = [f"- **[{e.get('Name', e['InternalName'])}]({e.get('RepoUrl') or f'https://github.com/{user}'})**: {side(e.get('Punchline', ''), lang)}"
-             for e in entries if e["InternalName"] != own]
+             for e in entries]  # Plugin Control steht immer zuerst
     old = readme.read_text(encoding="utf-8")
     new = re.sub(r"(<!-- plugins:start[^\n]*-->\n).*?(<!-- plugins:ende -->)", lambda m: m[1] + "\n" + "".join(l + "\n" for l in lines) + "\n" + m[2], old, flags=re.S)
     if new != old:

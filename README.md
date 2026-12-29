@@ -17,21 +17,38 @@ Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten S
    ```
 3. Im Systemmenü **Dalamud Plugins** wählen (oder `/xlplugins` eingeben), nach **Plugin Control** suchen und installieren.
 
-**Öffnen:** im Plugin-Installer unter „Installierte Plugins“ über „Plugins“ in der Serverleiste oder mit `/plugincontrol`.
+> **Eine Adresse für alles:** Über diese Adresse findest du [alle Plugins von Reblys](https://github.com/Reblys90/PluginControl#alle-plugins-von-reblys) im Installer, auch neue. Jedes lässt sich einzeln installieren, auch ohne Plugin Control. Mit Plugin Control kannst du sie alle an einem Ort verwalten, sie erscheinen dort automatisch.
+
+**Öffnen:** im Plugin-Installer unter „Installierte Plugins“, über „Plugins“ in der Serverleiste oder mit `/plugincontrol`.
 
 ## Funktionen
 
 - **Reiter je Plugin:** An/Aus, Öffnen und die wichtigsten Schalter, soweit das Plugin sie freigibt.
 - **Plugins von Reblys erscheinen von selbst**, auch neue. Dafür schaut Plugin Control alle 6 Stunden in die öffentlichen GitHub-Repos. Dabei werden keine Spieldaten verschickt.
 - **Andere Plugins hinzufügen:** in der „Übersicht“ aus den installierten auswählen. Für YesAlready gibt es zusätzlich An/Aus der Bestätigungen und Pause.
+- **Partner-Plugins nachinstallieren:** Empfohlene Plugins anderer Entwickler stehen in der „Übersicht“, mit Link zum Original, Dalamud-Adresse zum Kopieren und Installieren-Knopf.
 - **Schnellzugriff:** Linksklick auf „Plugins“ in der Serverleiste zeigt die Schalter aller Plugins, Rechtsklick öffnet das Fenster.
 - **Installieren und Aktualisieren:** Die Knöpfe öffnen den Dalamud-Installer an der richtigen Stelle.
 
 **Eigenes Plugin anschließen:** So gibst du als Entwickler Optionen frei: [Anleitung](anschluss/README.md).
 
+## Alle Plugins von Reblys
+
+<!-- plugins:start (kommt automatisch von sammeln.py) -->
+
+- **[Plugin Control](https://github.com/Reblys90/PluginControl)**: Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten Schaltern
+- **[Char Organizer](https://github.com/Reblys90/CharOrganizer)**: Alle Chars aufgeräumt: Leisten, Makros, HUD und Sets
+
+<!-- plugins:ende -->
+
+Alle Repos: [github.com/Reblys90](https://github.com/Reblys90?tab=repositories)
+
 ## Neuigkeiten
 
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
+
+**Letzte Anpassungen** (29.12.2026)
+- **Neu:** Partner-Plugins wie YesAlready in der Übersicht nachinstallieren; Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar; Links zu den GitHub-Seiten der Plugins
 
 **0.1.0** (29.12.2026)
 - Ein Reiter je Plugin mit An/Aus, Öffnen und den wichtigsten Schaltern
