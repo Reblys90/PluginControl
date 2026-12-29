@@ -113,10 +113,9 @@ for p in plugins:
         f"{USER}/{p['RepoUrl'].rstrip('/').split('/')[-1]}")
 
 for f in FOREIGN:
-    address = ["**Adresse für Dalamud / Dalamud address:**", "```", f["address"], "```", ""] if f.get("address") else []
     put(f["internalName"], f"{f['name']} (eingebunden)",
         "\n".join([f.get("de", ""), "", f.get("en", ""), "", f"**Original:** {f['repo']}", "",
-                   *address, "Von einem anderen Entwickler, Installation und Hilfe dort. / By another developer, install and support there."]))
+                   "Von einem anderen Entwickler: Installation, Hilfe und Spenden dort. / By another developer: install, support and donations there."]))
 
 # Spalte "Link" in der Tabelle: das Repo, bei fremden das Original. Klappt das nicht, bleiben die Karten trotzdem.
 links = {p["InternalName"]: p["RepoUrl"] for p in plugins} | {f["internalName"]: f["repo"] for f in FOREIGN}

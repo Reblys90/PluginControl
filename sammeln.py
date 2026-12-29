@@ -72,10 +72,19 @@ def side(text, lang):
     return (text[:cut], text[cut + 3:])[lang]
 
 
+# von Reblys eingetragene Partner, ohne "repo" ist es keiner
+foreign = path.parent / "fremde.json"
+partners = [f for f in json.loads(foreign.read_text(encoding="utf-8"))["plugins"] if f.get("name") and f.get("repo")] if foreign.is_file() else []
+partners.sort(key=lambda f: f["name"].lower())
+
 for file, lang in (("README.md", 0), ("README.en.md", 1)):
     readme = path.parent / file
     lines = [f"- **[{e.get('Name', e['InternalName'])}]({e.get('RepoUrl') or f'https://github.com/{user}'})**: {side(e.get('Punchline', ''), lang)}"
              for e in entries]  # Plugin Control steht immer zuerst
+    if partners:
+        lines += ["", ("**Partner-Plugins von anderen Entwicklern**, Installation, Hilfe und Spenden auf ihrer Seite:",
+                       "**Partner plugins by other developers**, install, support and donations on their page:")[lang], ""]
+        lines += [f"- **[{f['name']}]({f['repo']})**" + (f": {text}" if (text := f.get(("de", "en")[lang], "")) else "") for f in partners]
     old = readme.read_text(encoding="utf-8")
     new = re.sub(r"(<!-- plugins:start[^\n]*-->\n).*?(<!-- plugins:ende -->)", lambda m: m[1] + "\n" + "".join(l + "\n" for l in lines) + "\n" + m[2], old, flags=re.S)
     if new != old:

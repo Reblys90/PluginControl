@@ -28,7 +28,7 @@ Verwaltet deine Plugins an einem Ort: ein Reiter je Plugin mit den wichtigsten S
 - **Alles an einem Ort:** Plugins von Reblys lassen sich ganz im Reiter bedienen, mit allen Seiten und Einstellungen, sobald sie das unterstützen. Das eigene Fenster gibt es weiterhin.
 - **Plugins von Reblys erscheinen von selbst**, auch neue. Dafür schaut Plugin Control alle 6 Stunden in die öffentlichen GitHub-Repos. Dabei werden keine Spieldaten verschickt.
 - **Andere Plugins hinzufügen:** in der „Übersicht“ aus den installierten auswählen. Für YesAlready gibt es zusätzlich An/Aus der Bestätigungen und Pause.
-- **Partner-Plugins:** Trägt Reblys Plugins anderer Entwickler ein, erscheinen sie von selbst und lassen sich ganz im Reiter bedienen, wenn sie mitmachen. Fehlt eines, steht es in der „Übersicht“ zum Nachinstallieren, mit Link zum Original, Dalamud-Adresse zum Kopieren und Installieren-Knopf.
+- **Partner-Plugins:** Trägt Reblys Plugins anderer Entwickler ein, erscheinen sie von selbst und lassen sich ganz im Reiter bedienen, wenn sie mitmachen. Fehlt eines, führt der Knopf in der „Übersicht“ auf die Seite des Entwicklers, dort stehen Installation, Hilfe und Spenden.
 - **Schnellzugriff:** Linksklick auf „Plugins“ in der Serverleiste zeigt die Schalter aller Plugins, Rechtsklick öffnet das Fenster.
 - **Installieren und Aktualisieren:** Die Knöpfe öffnen den Dalamud-Installer an der richtigen Stelle.
 
@@ -51,8 +51,8 @@ Alle Repos: [github.com/Reblys90](https://github.com/Reblys90?tab=repositories)
 
 **Letzte Anpassungen** (29.12.2026)
 - **Neu:** Partner-Plugins erscheinen von selbst und lassen sich ganz im Reiter bedienen, wenn sie mitmachen; Plugins von Reblys lassen sich ganz im Reiter bedienen, sobald sie es unterstützen; Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar
-- **Verbesserungen:** Übersicht: An/Aus, Öffnen und Einstellungen direkt in jeder Zeile, keine leeren Reiter mehr
-- **Hotfix:** Die Partnerliste ist nach einem Update sofort aktuell
+- **Verbesserungen:** Übersicht: An/Aus, Öffnen und Einstellungen direkt in jeder Zeile, keine leeren Reiter mehr; Links zu Partner-Plugins führen auf die Seite des Entwicklers
+- **Hotfix:** Die Partnerliste ist nach einem Update sofort aktuell; Neue Versionen erscheinen gleich beim Öffnen des Fensters
 
 **0.1.0** (29.12.2026)
 - Ein Reiter je Plugin mit An/Aus, Öffnen und den wichtigsten Schaltern
