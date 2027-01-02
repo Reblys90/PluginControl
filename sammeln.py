@@ -60,6 +60,11 @@ for repo in repos:
             entries.append(entry)
 
 entries = entries[:1] + sorted(entries[1:], key=lambda e: e.get("Name", "").lower())
+# gemeinsamer Suchbegriff: "reblys" zeigt im Plugin-Installer alle eigenen Plugins
+for entry in entries:
+    tags = entry.get("Tags") or []
+    if not any(t.lower() == "reblys" for t in tags):
+        entry["Tags"] = [*tags, "reblys"]
 path.write_text(json.dumps(entries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
