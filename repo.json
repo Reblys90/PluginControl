@@ -25,7 +25,8 @@
       "settings",
       "einstellungen",
       "schalter",
-      "toggle"
+      "toggle",
+      "reblys"
     ],
     "Changelog": "- Neu: Partner-Plugins erscheinen von selbst und lassen sich ganz im Reiter bedienen, wenn sie mitmachen; Plugins von Reblys lassen sich ganz im Reiter bedienen, sobald sie es unterstützen; Eine Adresse für alle Plugins von Reblys, jedes bleibt einzeln installierbar\n- Verbesserungen: Übersicht: An/Aus, Öffnen und Einstellungen direkt in jeder Zeile, keine leeren Reiter mehr; Links zu Partner-Plugins führen auf die Seite des Entwicklers\n- Hotfix: Die Partnerliste ist nach einem Update sofort aktuell; Neue Versionen erscheinen gleich beim Öffnen des Fensters\n\nEN:\n- New: Partner plugins appear by themselves and can be used completely inside the tab if they take part; Plugins by Reblys can be used completely inside the tab once they support it; One address for all plugins by Reblys, each can still be installed on its own\n- Improvements: Overview: on/off, open and settings right in each row, no more empty tabs; Links to partner plugins lead to the developer's page\n- Hotfix: The partner list is up to date right after an update; New versions show up as soon as the window opens",
     "RepoUrl": "https://github.com/Reblys90/PluginControl",
@@ -83,7 +84,8 @@
       "hotbarsync",
       "organizer",
       "char organizer",
-      "hotbar copy"
+      "hotbar copy",
+      "reblys"
     ],
     "Changelog": "- Neu: Im Reiter \"Sicherung\" die Liste der installierten Dalamud-Plugins sichern und nach einem PC-Wechsel samt Adressen und auf Wunsch Einstellungen auf Knopfdruck wieder installieren, mit Prüfung, ob sie noch verfügbar sind, Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel\n- Verbesserungen: Sichern und Zurückholen von Chars und Plugins auf je einer Seite, wahlweise im Plugin oder als Datei, Leistenänderungen sind sofort gespeichert und mit \"Rückgängig\" zurücknehmbar, Einblende-Makros zeigen die Leiste jetzt standardmäßig 5 Sekunden, Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter \"Set-Menüs\" entfernt (angelegte Makros bleiben)\n- Hotfix: Einzelne Plugins lassen sich beim Zurückholen jetzt auch wirklich anhaken, Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert\n\nEN:\n- New: In the \"Backup\" tab, save the list of installed Dalamud plugins and reinstall it with all addresses and, if you like, settings at one click on a new PC, with a check whether they are still available, show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide\n- Improvements: Backing up and restoring characters and plugins on one page each, in the plugin or as a file, hotbar changes are saved right away and can be reverted with \"Undo\", show macros now display the bar for 5 seconds by default, clearer gear set list and interface, adjustable size per page and window, \"Set menus\" tab removed (macros already created stay)\n- Hotfix: Single plugins can now really be ticked when bringing them back, outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels",
     "RepoUrl": "https://github.com/Reblys90/CharOrganizer",
